@@ -7,6 +7,7 @@
 - I enjoy creating systems, networking solutions, and game mechanics.
 
 ## 🛠️ Languages & Tools
+- C#
 - Luau
 - Git
 - GitHub
