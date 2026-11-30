@@ -14,3 +14,4 @@
 
 ## 📫 Contact
 - Discord: `pietroa10`
+- Email: `opamanotud@gmail.com`
